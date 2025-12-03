@@ -1,0 +1,4 @@
+/home/shvedenko/AK/lab2/ninja/CMakeFiles/calc.dir
+/home/shvedenko/AK/lab2/ninja/CMakeFiles/main.dir
+/home/shvedenko/AK/lab2/ninja/CMakeFiles/edit_cache.dir
+/home/shvedenko/AK/lab2/ninja/CMakeFiles/rebuild_cache.dir
